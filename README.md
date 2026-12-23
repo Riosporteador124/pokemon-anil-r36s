@@ -10,6 +10,8 @@ Descarga el fangame desde [Lostie Fangames](https://lostiefangames.com/juegos/po
 
 **Versión requerida** · v4.14 para Windows
 
+**Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.**
+
 **Rendimiento en R36S** · Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego.
 
 ## Instalación
